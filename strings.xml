@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Owner Lookup</string>
+    <string name="accessibility_description">Used only while a lookup is running, to read the mobile money confirmation screen and press Cancel before any PIN is entered. It does nothing when no lookup is active.</string>
+</resources>
